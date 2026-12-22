@@ -8,7 +8,8 @@
     "generate": "nuxt generate"
   },
   "dependencies": {
-    "nuxt": "npm:nuxt-nightly@5x",
+    "nitro": "^3.0.261221-rc",
+    "nuxt": "^5.0.0-alpha.0",
     "nuxt-rebundle": "workspace:*"
   }
 }
